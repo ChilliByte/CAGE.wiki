@@ -19,9 +19,9 @@ These are scripts, such as `box.js` or `movingPlatform.js` which add functionali
 ## Level Files
 Once the Core Files have set up the game stage, and the Modules have been imported to add the required functionality to your game, Level files are where the stages are built, and the magic happens. The modules add *constructor functions*, which let you add objects to your game. For example:
 
-`level1.add(new Platform(10,5,6,1,Red));
- //Adds a 6x1 Red Platform at (10,5) to Level 1
- //*Red* is a an instance of BlockColorTile. See images.js for more details`
+`level1.add(new Platform(10,5,6,1,Red));  
+ //Adds a 6x1 Red Platform at (10,5) to Level 1  
+ //*Red* is a an instance of BlockColorTile. See images.js for more details`  
 
 ## Images
 `images.js` and `sprites.js` deal with the way images are rendered to the screen. `images.js` contains the code to draw the images, and `sprites.js` is where the sprites are defined. For example, you may define a "DirtSprite" to use when making platforms. This would be done in `sprites.js` and you should see the page for that file for more details on how to achieve this
