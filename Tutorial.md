@@ -56,12 +56,12 @@ Now, go to `index.html` in your IDE. In it, you can see that I have already link
 
 Now, back to level design. Go back to editing `basic.js`. Inside it, type the following:
 
-`var basicLevel;`  
-`basicLevel = new Level(60,noBg,noFg);`  
-`basicLevel.add(`  
-`  new Platform(0,18,30,2,dirt),`  
-`  new Platform(30,17,30,3,dirt)`  
-`);`  
+    var basicLevel;` 
+    basicLevel = new Level(60,noBg,noFg);
+    basicLevel.add(
+        new Platform(0,18,30,2,dirt),
+        new Platform(30,17,30,3,dirt)
+    );
 
 This defines a `basicLevel`, which is 60 tiles long. It adds 2 platforms to the level. For more details on what this code does, see the [level.js wiki page](Level) and the [platform.js wiki page](Platform). In essence, we are creating a `new Level`, and are `add`ing to it a list of `Platform`s. Two, to be exact. For other modules, say enemies or coins or sheets of ice, you would add the relevant objects to the list just like above.
 
@@ -74,12 +74,12 @@ This defines a `basicLevel`, which is 60 tiles long. It adds 2 platforms to the 
 We have a stage all ready, but no body to play it! We need to fix this!
 In menu.js, you will see the following code:
 
-`window.addEventListener("load",function() {`  
-`  document.querySelector("#splash button:first-of-type").onclick = function() {`  
-`    document.getElementById('splash').style.display='none';`  
-`    game.play();`  
-`  };`  
-`});`  
+    window.addEventListener("load",function() {
+      document.querySelector("#splash button:first-of-type").onclick = function() {
+        document.getElementById('splash').style.display='none';
+        game.play();
+      };
+    });
 
 It looks complicated if you're new to programming, but what it does is unpause the game when you click play! The first few lines handle the "when you click play" part, and `game.play()` plays the game! See the [`Game`](Game) object wiki page for more!
 
