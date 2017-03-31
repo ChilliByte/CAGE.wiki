@@ -1,1 +1,1 @@
-wip
+![Screenshot of a simple game](images/basicGameScreenshot.png)
