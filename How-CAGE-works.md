@@ -5,10 +5,10 @@ CAGE is composed of multiple core Javascript files which work together to create
 
 `index.html`
 `style.css`
-`background.js`
 `main.js`
 `game.js`
-
+`background.js`
+`manifest.json`
 
 These will set up a Game Stage for you to add objects, players, enemies and other modules onto. For more about these files, see their respective wiki page. For information on how to use these if you are new to CAGE, see the [Tutorial](Tutorial)
 
