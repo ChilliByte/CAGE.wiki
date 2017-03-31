@@ -1,5 +1,4 @@
-# How CAGE works
-CAGE is a modular Game Engine, and is composed of two different types of script: Core Engine scripts and Modules
+CAGE is a modular Game Engine, and is composed of two different types of script: Core Engine scripts and Modules, upon which your levels and assets will function.
 
 ## Core Files 
 CAGE is composed of multiple core Javascript files which work together to create your game. These are:
@@ -25,3 +24,6 @@ Once the Core Files have set up the game stage, and the Modules have been import
 
 ## Images
 `images.js` and `sprites.js` deal with the way images are rendered to the screen. `images.js` contains the code to draw the images, and `sprites.js` is where the sprites are defined. For example, you may define a "DirtSprite" to use when making platforms. This would be done in `sprites.js` and you should see the page for that file for more details on how to achieve this
+
+***
+Now that you understand how CAGE works, head on over to the [Tutorial](Tutorial) to begin making your first CAGE game!
