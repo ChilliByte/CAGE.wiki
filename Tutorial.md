@@ -63,7 +63,7 @@ Now, back to level design. Go back to editing `basic.js`. Inside it, type the fo
         new Platform(30,17,30,3,dirt)
     );
 
-This defines a `basicLevel`, which is 60 tiles long. It adds 2 platforms to the level. For more details on what this code does, see the [level.js wiki page](Level) and the [platform.js wiki page](Platform). In essence, we are creating a `new Level`, and are `add`ing to it a list of `Platform`s. Two, to be exact. For other modules, say enemies or coins or sheets of ice, you would add the relevant objects to the list just like above.
+This defines a `basicLevel`, which is 60 tiles long. It adds 2 platforms to the level. For more details on what this code does, see the [level.js wiki page](level.js) and the [platform.js wiki page](platform.js). In essence, we are creating a `new Level`, and are `add`ing to it a list of `Platform`s. Two, to be exact. For other modules, say enemies or coins or sheets of ice, you would add the relevant objects to the list just like above.
 
 *To reiterate*: To add a new type of object to your level:
 * Include its code in `/modules/`
@@ -81,12 +81,12 @@ In menu.js, you will see the following code:
       };
     });
 
-It looks complicated if you're new to programming, but what it does is unpause the game when you click play! The first few lines handle the "when you click play" part, and `game.play()` plays the game! See the [`Game`](Game) object wiki page for more!
+It looks complicated if you're new to programming, but what it does is unpause the game when you click play! The first few lines handle the "when you click play" part, and `game.play()` plays the game! See the [`Game`](game.js) object wiki page for more!
 
 The problem with this is that it plays the game with no player in the game! to fix this, lets tell the game to add a player to the game when you click play. Immediately before `game.play()` add the following:
   
 `    new Player(1,1,{left:65,right:68,up:32,open:83},RedSprite);` 
   
-This spawns in a `new Player` at `1,1`. the numbers in the braces `{}` are the controls for the player, and RedSprite is a Sprite that I have defined for you in sprite.js to be, well, red! For more about the player object, see the [player.js wiki page](Player)
+This spawns in a `new Player` at `1,1`. the numbers in the braces `{}` are the controls for the player, and RedSprite is a Sprite that I have defined for you in sprite.js to be, well, red! For more about the player object, see the [player.js wiki page](player.js)
 
 This will now spawn in a new player into your level when you hit play! Give it a go! Pretty cool, huh? Try adding more platforms, or changing the length of the level, maybe even add more levels? The possibilities are endless!
