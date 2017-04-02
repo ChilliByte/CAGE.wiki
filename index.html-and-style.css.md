@@ -8,5 +8,5 @@ Scripts are loaded sequentially from top to bottom, so make sure you include you
 
 Menus are also written in this file, to learn more about how to create a menu, see the wiki page on [Menus](Menus)
 
-### Style.css
+### style.css
 This file is used to style the game and menus, and is not in anyway different to a normal website stylesheet. There are a few styles in the provided stylesheet, but you are free to write your own if you require
