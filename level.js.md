@@ -5,19 +5,24 @@ Level.js is a core module that creates a class for platformer levels. On this pa
 * Level Object Methods 
 
 ## How to use Level
-If you are a beginner to CAGE, please first see the [Tutorial](Tutorial). 
-First create a new level:
-    var level1 = new Level(60,noBg,noFg);
-Then add objects to it:
-    level1.add(new Platform(16,60,1,4));
-For more details on `Level`, read ahead.
+If you are a beginner to CAGE, please first see the [Tutorial](../Tutorial).  
+   
+First create a new level:  
 
+    var level1 = new Level(60,noBg,noFg);
+
+Then add objects to it:  
+
+    level1.add(new Platform(16,60,1,4));
+
+For more details on `Level`, read ahead.  
+  
 ## Level Object Constructor
     constructor(length,background,foreground)
 
 The level constuctor takes 3 arguments:  
 `length`, length of the level in tiles. Should be an integer, but any positive real number is valid.  
-`background` and `foreground`, which are both `Background`s, defined in [images.js](Images). `LevelObject.draw()` first draws `background`, then all of the level objects, and then foreground  over the entire game. Use these to draw decorations in your game.
+`background` and `foreground`, which are both `Background`s, defined in [images.js](../Images). `LevelObject.draw()` first draws `background`, then all of the level objects, and then foreground  over the entire game. Use these to draw decorations in your game.
 
 ## Level Object Properties
     len = length*u;  //converts the length in tiles to length in Game Pixels and stores it.
