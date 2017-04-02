@@ -5,7 +5,7 @@ Level.js is a core module that creates a class for platformer levels. On this pa
 * Level Object Methods 
 
 ## How to use Level
-If you are a beginner to CAGE, please first see the [Tutorial](../Tutorial).  
+If you are a beginner to CAGE, please first see the [Tutorial](Tutorial).  
    
 First create a new level:  
 
