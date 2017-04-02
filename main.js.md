@@ -21,15 +21,15 @@ Your game will almost certainly require more variables than this, and the defaul
 Game pixels are independent of screen size, to make sure the game runs correctly regardless of the screen size. The game, by default is 4000 by 2000 pixels, and it is then resized by CAGE to the size of your screen.
 
 ### Functions
-See [`/application/main.js`](/ChilliByte/CAGE/tree/master/application/main.js) for code
-
-`window.onload()`
+See [`/application/main.js`](/ChilliByte/CAGE/tree/master/application/main.js) for code  
+  
+`window.onload()`  
 Runs `reset()`, fetches the canvas, gets its context and sets its size.
 Then calls `render()` (See [`/application/game.js`](/ChilliByte/CAGE/tree/master/application/game.js)) or [game.js wiki](game.js)) if the level files are loaded correctly. This is done via `scriptCount()`
-
-`reset()`
+  
+`reset()`  
 Moves the chrome window to the top left corner, and sets it to max width and height
 If you wish to adapt CAGE for a webpage, simply remove this function, though this is not reccommended
-
-`scriptCount(type)`
+  
+`scriptCount(type)`  
 Loops through `index.html`, and counts the number of included scripts in the folder "type", and returns it.
