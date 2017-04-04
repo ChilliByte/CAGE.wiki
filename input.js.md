@@ -26,6 +26,7 @@ The `input` modules adds a method, `getPosition(e)` which returns an object of `
     gameY   // Independent of client screen
 
 Example Use:
+
     function CanvasClickHandler(e) {
         var coords = getPosition(e); // e contains player click event
         game.players[0].x = coords.gameX;
