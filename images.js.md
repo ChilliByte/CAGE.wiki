@@ -88,3 +88,42 @@ These sprites do not render anything. they are called `noBg`, `noFg`, and  `noTi
 All arguments passed to it are ignored, and no canvas operations occur. It simply terminates as soon as it is run.
 
 ## `Player` and `Mob` Sprites
+The default `Player` and `Mob` sprites are defined in Sprites.js, along with how they are animated. You can modify how they are animated yourself, or you can simply use the animation functions provided.
+
+## `PlayerSprites`
+
+A `PlayerSprite` `ImageObject` takes a filepath and a data object in its constructor, and these are used to render the Player depending on its current state, The `data` object has many properties, which are:
+
+     sw: Sprite Width
+     sh: Sprite Height
+     drx: Falling, Facing Right,X Co-ord
+     dry: Falling, Facing Right,Y Co-ord
+     dlx: Falling, Facing Left,X Co-ord
+     dly: Falling, Facing Left,Y Co-ord
+     urx: Jumping, Facing Right,X Co-ord
+     ury: Jumping, Facing Right,Y Co-ord
+     ulx: Jumping, Facing Left,X Co-ord
+     uly: Jumping, Facing Left,Y Co-ord
+     lbx: Skidding, facing left, X Co-ord     
+     lby: Skidding, facing left, Y Co-ord
+     rbx: Skidding, facing right, X Co-ord     
+     rby: Skidding, facing right, Y Co-ord
+     l1x: Walking Left, Frame 1, X Co-ord
+     l1y: Walking Left, Frame 1, Y Co-ord
+     l2x: Walking Left, Frame 2, X Co-ord
+     l2y: Walking Left, Frame 2, Y Co-ord
+     r1x: Walking Right, Frame 1, X Co-ord
+     r1y: Walking Right, Frame 1, Y Co-ord
+     r2x: Walking Right, Frame 2, X Co-ord
+     r2y: Walking Right, Frame 2, Y Co-ord
+     slx: Standing, Facing Left, X Co-ord
+     sly: Standing, Facing Left, Y Co-ord
+     srx: Standing, Facing Right, X Co-ord
+     sry: Standing, Facing Right, Y Co-ord
+     frn: Frame Number
+     afn: Animation Frame Number
+
+These can be accessed in the following way: `PlayerSpriteObject.d.PropertyName` if you need to. If you simply need to hookup your spritesheet to the existing animation engine, simply get the x and y co-ordinates of the relevant frames, and assign them to the above properties. The `PlayerSpriteObject.draw()` method will handle the animation.
+
+### Mob Sprites
+
