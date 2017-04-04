@@ -1,6 +1,6 @@
 images.js implements Tiles and Sprites, collectively referred to as ImageObjects for the game to use to render objects. On this page you will find:
 
-* `ImageObject types`
+* `ImageObject` types
 * How to use images
 * Invisible Sprites
 * `Player` and `Mob` sprites
