@@ -141,4 +141,5 @@ You need to:
     
     
 ### Mob Sprites
-MobSprites are not passed to mobs, which is different to all other images. Instead they are passed to a static `MobSprite.draw()` method, which cannot be modified yet and handles drawing mobs.
+MobSprites are not passed to mobs, which is different to all other images. Instead they are passed to a static `MobSprite.draw()` method, which cannot be modified yet and handles drawing mobs. To add your own mobs, modify the mob sprite image file. Try and match the format of the sprites. This will be fixed in a future release (Written April 2017)
+
