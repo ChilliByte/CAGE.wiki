@@ -70,7 +70,7 @@ Backgrounds are created in a similar way. You may either define your layers as s
         new Sprite("assets/sky1.png",0,0,40,20,0,0,4000,2000,0)  
     ]);
 
-*Note*: The topmost sprite is rendered last. If elements of your background are not rendering, this will be why.
+*Note*: The topmost sprite is rendered last. If elements of your background are not rendering, this will be why.  
 *Note*: Backgrounds only except `Sprite` or `BlockColSprite` objects. Attempting to draw `Tile` elements will go badly.
 
 These backgrounds are passed to the `Level` constructor when creating new levels. They will be drawn both behind and in front of the level. To add `level1Bg` to `level1`, pass it to the `level` constructor, like so:
@@ -125,5 +125,20 @@ A `PlayerSprite` `ImageObject` takes a filepath and a data object in its constru
 
 These can be accessed in the following way: `PlayerSpriteObject.d.PropertyName` if you need to. If you simply need to hookup your spritesheet to the existing animation engine, simply get the x and y co-ordinates of the relevant frames, and assign them to the above properties. The `PlayerSpriteObject.draw()` method will handle the animation.
 
-### Mob Sprites
+*Modifying the Animation Function*
+If you want to add more frames for the animation, modify the  `PlayerSpriteObject.draw()` function. This will require a thorough understanding of Javascript and CAGE.  
+  
+You need to:
 
+1. Add the X and Y co-ordinates of the frames you want to add to the `data` object
+2. Add a conditional for when you want the frame to display to the `PlayerSpriteObject.draw()` function. For example:
+
+    if(player.x == 300) { //When the player being drawn is at x = 300
+        //Draw the player. lx and ly should be replaced with the properties you added to the `PlayerSprite` object.
+        c.drawImage(this.img,this.d.lx,this.d.ly,this.d.sw,this.d.sh,player.x,player.y,player.w,player.h);
+        return //This line is required, else the engine will draw over the sprite.
+    }}  
+    
+    
+### Mob Sprites
+MobSprites are not passed to mobs, which is different to all other images. Instead they are passed to a static `MobSprite.draw()` method, which cannot be modified yet and handles drawing mobs.
