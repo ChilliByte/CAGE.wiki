@@ -40,7 +40,7 @@ Then, it updates the game, if it isnt paused:
 
 `LevelObject.update()` and `Player.updateAll()` are documented in the [Level](level.js) and [Player](player.js) documentation. 
 
-After updating all the objects, it draws them all, regardless of whether the game is paused or not. This is for aesthetic reasons, but feel free to move this code inside the earlier conditional if you so wish
+After updating all the objects, it draws them all, depending on whether the game is paused or not. 
 
     //Clear The Last Frame
     c.clearRect(0, 0, 40*u, 20*u);
