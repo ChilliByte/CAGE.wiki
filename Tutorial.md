@@ -41,7 +41,7 @@ We're close to writing your first level. First, you need to import the modules t
 [`modules/images.js`](/ChilliByte/CAGE/tree/master/modules/images.js)      
 [`modules/input.js`](/ChilliByte/CAGE/tree/master/modules/input.js)  
 [`modules/level.js`](/ChilliByte/CAGE/tree/master/modules/level.js)  
-[`modules/menus.js`](/ChilliByte/CAGE/tree/master/Game/DemoApp/menus.js)  
+[`modules/menus.js`](/ChilliByte/CAGE/blob/master/game/DemoApp/modules/menus.js)  
 [`modules/platform.js`](/ChilliByte/CAGE/tree/master/modules/platform.js)  
 [`modules/player.js`](/ChilliByte/CAGE/tree/master/modules/player.js)  
 [`modules/projectile.js`](/ChilliByte/CAGE/tree/master/modules/projectile.js)  
