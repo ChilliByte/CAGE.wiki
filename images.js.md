@@ -131,13 +131,14 @@ If you want to add more frames for the animation, modify the  `PlayerSpriteObjec
 You need to:
 
 1. Add the X and Y co-ordinates of the frames you want to add to the `data` object
-2. Add a conditional for when you want the frame to display to the `PlayerSpriteObject.draw()` function. For example:
+2. Add a conditional for when you want the frame to display to the `PlayerSpriteObject.draw()` function. For example:  
+  
 
-    if(player.x == 300) { //When the player being drawn is at x = 300
-        //Draw the player. lx and ly should be replaced with the properties you added to the `PlayerSprite` object.
-        c.drawImage(this.img,this.d.lx,this.d.ly,this.d.sw,this.d.sh,player.x,player.y,player.w,player.h);
-        return //This line is required, else the engine will draw over the sprite.
-    }}  
+        if(player.x == 300) { //When the player being drawn is at x = 300
+            //Draw the player. lx and ly should be replaced with the properties you added to the `PlayerSprite` object.
+            c.drawImage(this.img,this.d.lx,this.d.ly,this.d.sw,this.d.sh,player.x,player.y,player.w,player.h);
+            return //This line is required, else the engine will draw over the sprite.
+        }  
     
     
 ### Mob Sprites
