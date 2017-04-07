@@ -21,12 +21,12 @@ From the repo, download and save the following files inside the folder you made:
  
 For this game, they need no modification, but feel free to experiment! Try changing the text in `index.html` to the name of your first game! Change the colours in `style.css`! If you break something, just redownload the relevant files. To learn about what they do in more detail, see the relevant wiki pages for each file, but here is a short explanation:
 
-`index.html`: The main webpage that the Chrome App loads - the  Game Canvas and Menus are here  
-`style.css`: Controls the styling of index.html. Mainly used to style menus.  
-`main.js`: Contains important game variables, and code to run the game once the page has loaded.  
-`game.js`: Contains the main render loop, which tells the player, level and hud to update and draw themselves  
-`background.js`: Script to tell Chrome which page to open when it loads the app runtime, run before CAGE starts  
-`manifest.json`: JSON Data used to tell Chrome what the app is and what permissions it requires.
+[`index.html`](/ChilliByte/CAGE/tree/master/game/DemoApp/index.html): The main webpage that the Chrome App loads - the  Game Canvas and Menus are here  
+[`style.css`](/ChilliByte/CAGE/tree/master/game/DemoApp/style.css): Controls the styling of index.html. Mainly used to style menus.  
+[`main.js`](/ChilliByte/CAGE/tree/master/game/DemoApp/main.js): Contains important game variables, and code to run the game once the page has loaded.  
+[`game.js`](/ChilliByte/CAGE/tree/master/game/DemoApp/game.js): Contains the main render loop, which tells the player, level and hud to update and draw themselves  
+[`background.js`](/ChilliByte/CAGE/tree/master/game/DemoApp/background.js): Script to tell Chrome which page to open when it loads the app runtime, run before CAGE starts  
+[`manifest.json`](/ChilliByte/CAGE/tree/master/game/DemoApp/manifest.json)  : JSON Data used to tell Chrome what the app is and what permissions it requires.
 
 You will also need the `icon_128.png` and `icon_16.png` files. The can be found at [`/application/assets/`](/ChilliByte/CAGE/tree/master/application/assets). Put them in the assets folder of your project.
 
@@ -41,11 +41,11 @@ We're close to writing your first level. First, you need to import the modules t
 [`modules/images.js`](/ChilliByte/CAGE/tree/master/modules/images.js)      
 [`modules/input.js`](/ChilliByte/CAGE/tree/master/modules/input.js)  
 [`modules/level.js`](/ChilliByte/CAGE/tree/master/modules/level.js)  
-[`modules/menus.js`](/ChilliByte/CAGE/tree/master/modules/menus.js)  
+[`modules/menus.js`](/ChilliByte/CAGE/tree/master/Game/DemoApp/menus.js)  
 [`modules/platform.js`](/ChilliByte/CAGE/tree/master/modules/platform.js)  
 [`modules/player.js`](/ChilliByte/CAGE/tree/master/modules/player.js)  
 [`modules/projectile.js`](/ChilliByte/CAGE/tree/master/modules/projectile.js)  
-[`modules/sprites.js`](/ChilliByte/CAGE/tree/master/modules/sprites.js)  
+[`modules/sprites.js`](/ChilliByte/CAGE/tree/master/Game/DemoApp/sprites.js)  
 
 Just add those to your `modules` folder and you should be ready to go!
 
