@@ -63,7 +63,9 @@ Now, back to level design. Go back to editing `basic.js`. Inside it, type the fo
         new Platform(30,17,30,3,dirt)
     );
 
-This defines a `basicLevel`, which is 60 tiles long. It adds 2 platforms to the level. For more details on what this code does, see the [level.js wiki page](level.js) and the [platform.js wiki page](platform.js). In essence, we are creating a `new Level`, and are `add`ing to it a list of `Platform`s. Two, to be exact. For other modules, say enemies or coins or sheets of ice, you would add the relevant objects to the list just like above.
+This defines a `basicLevel`, which is 60 tiles long. It adds 2 platforms to the level. For more details on what this code does, see the [level.js wiki page](level.js) and the [platform.js wiki page](platform.js). In essence, we are creating a `new Level`, and are `add`ing to it a list of `Platform`s. Two, to be exact.   
+  
+If you wish to add other modules, say enemies or coins or sheets of ice, you would add the relevant objects to the list just like above.
 
 *To reiterate*: To add a new type of object to your level:
 * Include its code in `/modules/`
